@@ -1,0 +1,145 @@
+*, *::before, *::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: SN Pro;
+}
+
+body {
+    background: linear-gradient(to bottom right, #7e42f5, #da42f5);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+body.horror {
+    background-color: black;
+}
+
+.card   {
+    margin: 70px;
+    background-color: rgba(255, 255, 255, 0.921);
+    border-radius: 30px;
+}
+
+.whom, .photo, .question, .answer {
+    margin-top: 20px;
+    padding: 10px;
+}
+
+.whom {
+    display: flex;
+    justify-content: center;
+}
+
+.photo {
+    display: flex;
+    justify-content: center;
+}
+
+.photo img { 
+    width: 70%;
+    border-radius: 15px;
+}
+
+.question {
+    display: flex;
+    justify-content: center;
+}
+
+.answer {
+    display: flex;
+    justify-content: space-between;
+}
+
+.answer-yes {
+    width: 50%;
+    height: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.answer-yes button, .answer-no button {
+    width: 45%;
+    border-radius: 20px;
+    border: none;
+    background-color: rgb(207, 206, 206);
+    padding: 10px;
+    transition: ease 0.3s;
+}
+
+.answer-yes button:hover, .answer-no button:hover {
+    background-color: rgb(174, 174, 174);
+    cursor: pointer;
+}
+
+.answer-no {
+    width: 50%;
+    height: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+.answer-no button {
+    position: absolute;
+}
+
+.horror img {
+    width: 100vw;
+    height: 100vh;
+}
+
+.horror {
+    display: none;
+    position: fixed;
+    inset: 0;
+    justify-content: center;
+    align-items: center;
+}
+
+.answer.center {
+    justify-content: center;
+}
+
+.answer.center .answer-yes {
+    width: 80%;
+}
+
+.final-content {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.final-content h2 {
+    margin-bottom: 20px;
+}
+
+.final-content p {
+    margin-top: 10px;
+}
+
+@media (min-width: 600px) {
+    body {
+        background: linear-gradient(to bottom right, #ffffff, #da42f5);
+    }
+
+    .card {
+        max-width: 650px;
+    }
+
+    .answer {
+        height: 170px;
+    }
+
+    .answer-yes, .answer-no {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+}
+
